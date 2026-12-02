@@ -5,7 +5,7 @@ from datetime import date
 from pathlib import Path
 import tkinter as tk
 from tkinter import messagebox, ttk
-ojojoj
+
 FILE = Path(__file__).with_name("sesi_futsal.csv")
 TARGET_DRIBEL = 16
 TARGET_UMPAN = 9
